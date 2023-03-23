@@ -1,4 +1,4 @@
-### Welcome to the HamidLab Wiki! 
+**Welcome to the HamidLab Wiki!**
 
 This wiki is a central repository of SOPs for our lab, and it is a great way to stay up-to-date on the latest softwares and analyses.
 
