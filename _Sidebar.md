@@ -1,1 +1,1 @@
-- [Home](https://github.com/f-hamidlab/labcodes/wiki)
+- [Lab routines](https://github.com/f-hamidlab/labcodes/wiki/0.-HamidLab-routines)
