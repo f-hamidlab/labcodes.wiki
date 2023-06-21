@@ -25,11 +25,22 @@ software version. This section explains how to install different types of packag
 
 ### R package
 
-1. R packages should be installed or updated in the terminal, using sudo mode.
+R packages should be installed or updated in the terminal, using sudo mode. Please ask lab admins if you 
+need some packages installed on the workstation:
+
 
 ### Python modules
 
-TEXT TEXT TEXT
+Some software are written in Python and requires specific set of dependencies (suite2p, DeepLabCut etc).
+If there is a need to install such modules, we will do so through conda within a new conda environment.
+The environment should be named after the software and tools related to that modules should be installed
+in that environment. The code below shows an example of installing `suite2p` module on the workstation:
+
+```bash
+conda create --name suite2p python=3.8
+conda activate suite2p
+python -m pip install suite2p[gui]
+```
 
 ### List of installed software
 
