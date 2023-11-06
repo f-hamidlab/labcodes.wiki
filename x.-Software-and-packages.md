@@ -47,7 +47,7 @@ python -m pip install suite2p[gui]
 |Software | Version | Latest Version|
 |-----|:-----:|:-----:|
 | hisat2|2.2.1|2.2.1 |
-| samtools|1.11|1.18 |
+| samtools|1.18|1.18 |
 | julia|1.6.3|1.9.2 |
 | whippet|1.6.1|1.6.1 |
 | meme|5.3.3|5.5.3 |
